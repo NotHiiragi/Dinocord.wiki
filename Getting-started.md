@@ -6,7 +6,7 @@ Here is a quick tutorial on how to get started with Dinocord, first you have to 
 
 First we have to import the library which you do by doing this
 ```typescript
-import { Client, createMessage } from 'https://deno.land/x/dinocord@v0.0.4/mod.ts';
+import { Client, createMessage } from 'https://deno.land/x/dinocord@v0.0.5/mod.ts';
 ```
 Now that makes it so we wont get any errors when running the file since it has everything defined in this mod.ts file.
 To continue we have to make the bot so it knows when to run and we also need the connect function so it connects to Discord
