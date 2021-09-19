@@ -2,7 +2,7 @@
 
 Here is a quick tutorial on how to get started with Dinocord, first you have to make sure you have the correct software downloaded, I would suggest [Visual Studio Code](https://code.visualstudio.com/download) if you are going to host it locally. You also need [Deno](deno.land) installed to run the bot. Now when that is done lets begin.
 
-# Importing and making the client
+## Importing and making the client
 
 First we have to import the library which you do by doing this
 ```typescript
@@ -18,7 +18,7 @@ client.connect("TOKEN");
 
 When that is done we can run the command to start the bot in the CMD/terminal (Which is ``` deno run --allow-all (filename).ts ```)
 
-# Ready function
+## Ready function
 
 Now we can see that the bot is online we can add a ready function to see it in the console instead. This is by using the client we made in the last step
 
@@ -30,7 +30,7 @@ client.on('ready', () => {
 
 That there will send a message in the console that says "Ready!" when the bot has connected to discord.
 
-# Sending messages
+## Sending messages
 
 To send messages with the bot we have to use the createMessage function we imported earlier
 
@@ -46,7 +46,7 @@ client.on('message', async (message: any) => {
 
 If you have copy pasted that code in the main file start it and send "s" in the server the bot is in and it will return "I am a bot!" Congrats you have made a working bot in a WIP discord library. 
 
-### TL;DR
+## TL;DR
 
 Here is an example that you can use if you dont want to read it all.
 
